@@ -407,14 +407,29 @@ boost:U(`<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs>
      Ligne facultative : tu peux la supprimer, ou laisser le fichier absent.
    ================================================================ */
 const data=[
-
- /* ----------- STATIC / FROZEN --------- */
+ 
+ /* ---------- PUFFS ---------- */
  {
-  image: "test.png",
-  nom: "FROZEN / STATIC",
+  image: "categories/jaune.PNG",
+  nom: "HASCHISCH",
   articles: [
+   
+   {
+    nom: "Mousseux 🧽",
+    description: "Origine : 🇲🇦",
+    image: "Cate1/jiji.jpg",
+    video: "Cate1/jiji.MOV",
+    strains: ["Jaune"],
+    prix: [
+     { quantite: "10G", livraison: 50, meetup: 40 },
+     { quantite: "25G", livraison: 100, meetup: 90 },
+     { quantite: "50G", livraison: 150, meetup: 140 },
+     { quantite: "100G", livraison: 290, meetup: 280 },
+     { quantite: "1KG", livraison: 2300, meetup: 2250 },
+    ],
+   },
 
-     {
+   {
     nom: "Frozen 🧊",
     description: "Origine : 🇪🇸",
     image: "caca.jpg",
@@ -428,14 +443,6 @@ const data=[
      { quantite: "1KG", livraison: 4550, meetup: 4500 },
     ],
    },
-  ],
- },
-
- /* ----------- DRY / FILTRE --------- */
- {
-  image: "test.png",
-  nom: "DRY / FILTRÉ",
-  articles: [
 
     {
     nom: "Dry-Sift",
@@ -464,29 +471,6 @@ const data=[
      { quantite: "50G", livraison: 190, meetup: 180 },
      { quantite: "100G", livraison: 350, meetup: 340 },
      { quantite: "1KG", livraison: 3000, meetup: 2950 },
-    ],
-   },
-  ],
- },
-
- /* ---------- PUFFS ---------- */
- {
-  image: "categories/jaune.PNG",
-  nom: "HASCHISCH",
-  articles: [
-   
-   {
-    nom: "Mousseux 🧽",
-    description: "Origine : 🇲🇦",
-    image: "Cate1/jiji.jpg",
-    video: "Cate1/jiji.MOV",
-    strains: ["Jaune"],
-    prix: [
-     { quantite: "10G", livraison: 50, meetup: 40 },
-     { quantite: "25G", livraison: 100, meetup: 90 },
-     { quantite: "50G", livraison: 150, meetup: 140 },
-     { quantite: "100G", livraison: 290, meetup: 280 },
-     { quantite: "1KG", livraison: 2300, meetup: 2250 },
     ],
    },
   ],
@@ -541,10 +525,10 @@ const data=[
     video: "pipi.MOV",
     prix: [
      { quantite: "1", livraison: 80, meetup: 70 },
-     { quantite: "5", livraison: 150, meetup: 140 },
-     { quantite: "10", livraison: 240, meetup: 230 },
-     { quantite: "50", livraison: 450, meetup: 440 },
-     { quantite: "100", livraison: 4000, meetup: 3950 },
+     { quantite: "5", livraison: 290, meetup: 280 },
+     { quantite: "10", livraison: 520, meetup: 500 },
+     { quantite: "50", livraison: 1800, meetup: 1750 },
+     { quantite: "100", livraison: 3100, meetup: 3000 },
     ],
    },
   ],
